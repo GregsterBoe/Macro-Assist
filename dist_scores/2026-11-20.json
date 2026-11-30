@@ -1,0 +1,78 @@
+{
+  "report_date": "2026-11-20",
+  "scored_at": "2026-11-30",
+  "observations": [
+    {
+      "date": "2026-11-20",
+      "asset": "Bitcoin",
+      "note_name": "Bitcoin",
+      "unit": "%",
+      "horizon": 5,
+      "published_in_note": true,
+      "claim": "iqr",
+      "bucket": "NFCI:mid|YC:positive|CREDIT:tight",
+      "bucket_n": 756,
+      "eval_date": "2026-11-25",
+      "entry": 58798.9805,
+      "exit": 60378.1992,
+      "realized": 2.6858,
+      "pit_bin": 2,
+      "inside_iqr": true,
+      "above_median": true,
+      "arms": {
+        "published": {
+          "pinball": {
+            "0.25": 1.756448,
+            "0.5": 1.452896,
+            "0.75": 0.226052
+          },
+          "pinball_mean": 1.145132,
+          "quantiles": {
+            "0.25": -4.34,
+            "0.5": -0.22,
+            "0.75": 3.59
+          }
+        },
+        "unconditional": {
+          "pinball": {
+            "0.25": 1.415707,
+            "0.5": 1.125965,
+            "0.75": 0.477815
+          },
+          "pinball_mean": 1.006496,
+          "quantiles": {
+            "0.25": -2.977,
+            "0.5": 0.4339,
+            "0.75": 4.5971
+          }
+        },
+        "trailing_250": {
+          "pinball": {
+            "0.25": 1.303678,
+            "0.5": 1.575262,
+            "0.75": 0.379955
+          },
+          "pinball_mean": 1.086298,
+          "quantiles": {
+            "0.25": -2.5289,
+            "0.5": -0.4647,
+            "0.75": 2.1792
+          }
+        },
+        "har_gaussian": {
+          "pinball": {
+            "0.25": 1.596588,
+            "0.5": 1.342896,
+            "0.75": 0.253692
+          },
+          "pinball_mean": 1.064392,
+          "quantiles": {
+            "0.25": -3.7006,
+            "0.5": 0.0,
+            "0.75": 3.7006
+          }
+        }
+      }
+    }
+  ]
+}
