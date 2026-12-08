@@ -1,0 +1,156 @@
+{
+ "asof": "2026-12-08",
+ "series": {
+  "breakeven_10y": {
+   "date": "2026-12-07",
+   "days_stale": 1,
+   "five_yr_mean": 2.346,
+   "frequency": "daily",
+   "mean_window_start": "2021-12-09",
+   "mean_window_years": 5.0,
+   "prev": 2.11,
+   "value": 2.12,
+   "vs_mean": -0.226
+  },
+  "cpi": {
+   "date": "2026-10-01",
+   "days_stale": 68,
+   "five_yr_mean_yoy": 3.43,
+   "frequency": "monthly",
+   "prev": 336.298,
+   "value": 337.476,
+   "yoy_pct": 4.08
+  },
+  "fed_funds_rate": {
+   "date": "2026-11-01",
+   "days_stale": 37,
+   "frequency": "monthly",
+   "prev": 3.88,
+   "value": 3.88
+  },
+  "fed_total_assets": {
+   "date": "2026-12-02",
+   "days_stale": 6,
+   "frequency": "weekly",
+   "prev": 6732044.0,
+   "value": 6737773.0
+  },
+  "gdp": {
+   "date": "2026-07-01",
+   "days_stale": 160,
+   "frequency": "quarterly",
+   "prev": 32563.03,
+   "value": 33056.203
+  },
+  "hy_spread": {
+   "date": "2026-12-04",
+   "days_stale": 4,
+   "five_yr_mean": 3.055,
+   "frequency": "daily",
+   "mean_window_start": "2023-12-08",
+   "mean_window_years": 3.0,
+   "prev": 3.48,
+   "value": 3.55,
+   "vs_mean": 0.495
+  },
+  "jobless_claims": {
+   "date": "2026-11-28",
+   "days_stale": 10,
+   "five_yr_mean": 218696.154,
+   "frequency": "weekly",
+   "mean_window_start": "2021-12-11",
+   "mean_window_years": 5.0,
+   "prev": 191000.0,
+   "trend": "Falling",
+   "value": 181000.0,
+   "vs_mean": -37696.154,
+   "wow_pct": -5.24
+  },
+  "m2": {
+   "date": "2026-10-01",
+   "days_stale": 68,
+   "five_yr_mean_yoy": 1.51,
+   "frequency": "monthly",
+   "prev": 23414.3,
+   "value": 23532.8,
+   "yoy_pct": 5.89
+  },
+  "net_liquidity": {
+   "date": "2026-12-08",
+   "mom_pct": -1.19,
+   "trend": "Contracting",
+   "trend_summary": "Contracting, +-0.0% WoW, -1.2% MoM",
+   "value_bn": 5774.4,
+   "wow_pct": -0.0
+  },
+  "nfci": {
+   "date": "2026-11-27",
+   "days_stale": 11,
+   "five_yr_mean": -0.391,
+   "frequency": "weekly",
+   "mean_window_start": "2021-12-10",
+   "mean_window_years": 5.0,
+   "prev": -0.42,
+   "value": -0.407,
+   "vs_mean": -0.016
+  },
+  "philly_fed_mfg": {
+   "date": "2026-11-01",
+   "days_stale": 37,
+   "five_yr_mean": 3.323,
+   "frequency": "monthly",
+   "mean_window_start": "2021-12-01",
+   "mean_window_years": 4.9,
+   "mom_change": -14.6,
+   "prev": 20.9,
+   "value": 6.3,
+   "vs_mean": 2.977
+  },
+  "real_yield_10y": {
+   "date": "2026-12-04",
+   "days_stale": 4,
+   "five_yr_mean": 1.611,
+   "frequency": "daily",
+   "mean_window_start": "2021-12-09",
+   "mean_window_years": 5.0,
+   "prev": 2.95,
+   "value": 2.9,
+   "vs_mean": 1.289
+  },
+  "reverse_repo": {
+   "date": "2026-12-07",
+   "days_stale": 1,
+   "frequency": "daily",
+   "prev": 0.504,
+   "value": 0.686
+  },
+  "treasury_10y": {
+   "date": "2026-12-04",
+   "days_stale": 4,
+   "frequency": "daily",
+   "prev": 5.08,
+   "value": 5.01
+  },
+  "treasury_2y": {
+   "date": "2026-12-04",
+   "days_stale": 4,
+   "frequency": "daily",
+   "prev": 4.86,
+   "value": 4.79
+  },
+  "treasury_gen_acct": {
+   "date": "2026-12-02",
+   "days_stale": 6,
+   "frequency": "weekly",
+   "prev": 902038.0,
+   "value": 962700.0
+  },
+  "unemployment": {
+   "date": "2026-11-01",
+   "days_stale": 37,
+   "frequency": "monthly",
+   "prev": 4.1,
+   "value": 4.0
+  }
+ }
+}
