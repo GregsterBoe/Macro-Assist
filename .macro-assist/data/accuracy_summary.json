@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "arm": "market",
   "arm_composition": {
     "market": {
@@ -565,7 +565,7 @@
       }
     },
     "v2.2": {
-      "n_reports_in_pipeline": 47,
+      "n_reports_in_pipeline": 53,
       "n_reports_scored": 0,
       "windows": {
         "t5": {
