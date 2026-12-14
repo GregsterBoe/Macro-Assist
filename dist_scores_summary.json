@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07",
-  "n_observations": 622,
-  "n_sealed": 232,
+  "generated": "2026-12-14",
+  "n_observations": 641,
+  "n_sealed": 251,
   "n_exploratory": 390,
   "seal_start": "2026-09-07",
   "benchmark": "unconditional",
@@ -10,35 +10,35 @@
   "min_skill": 0.02,
   "horizons": {
     "t5": {
-      "n": 457,
-      "n_report_dates": 133,
+      "n": 476,
+      "n_report_dates": 137,
       "n_blocks": 7,
       "first_date": "2026-05-29",
-      "last_date": "2026-12-01",
-      "n_interval_claims": 232,
+      "last_date": "2026-12-07",
+      "n_interval_claims": 251,
       "interval_record_starts": "2026-09-07",
-      "coverage_iqr": 0.4698,
+      "coverage_iqr": 0.4542,
       "coverage_ci": {
-        "lo": 0.3067,
-        "hi": 0.5802,
+        "lo": 0.2979,
+        "hi": 0.5643,
         "n_boot": 2000,
-        "n_blocks": 3
+        "n_blocks": 4
       },
-      "above_median": 0.4136,
+      "above_median": 0.4076,
       "above_median_ci": {
-        "lo": 0.3251,
-        "hi": 0.5177,
+        "lo": 0.3211,
+        "hi": 0.5,
         "n_boot": 2000,
         "n_blocks": 7
       },
       "pit_histogram": {
-        "0": 0.3103,
-        "1": 0.2931,
-        "2": 0.1767,
-        "3": 0.2198
+        "0": 0.3307,
+        "1": 0.2829,
+        "2": 0.1713,
+        "3": 0.2151
       },
       "pooled_skill": {
-        "skill": -0.0134,
+        "skill": -0.0122,
         "arm": "published",
         "benchmark": "unconditional",
         "weighting": "equal per asset",
@@ -50,14 +50,14 @@
         "excluded": {},
         "min_pool_blocks": 2,
         "ci": {
-          "lo": -0.046,
-          "hi": 0.0123,
+          "lo": -0.0437,
+          "hi": 0.0139,
           "n_boot": 2000,
           "n_blocks": 6
         }
       },
       "pooled_skill_all_assets": {
-        "skill": 0.0019,
+        "skill": 0.0023,
         "arm": "published",
         "benchmark": "unconditional",
         "weighting": "equal per asset",
@@ -72,8 +72,8 @@
         "excluded": {},
         "min_pool_blocks": 2,
         "ci": {
-          "lo": -0.0239,
-          "hi": 0.0194,
+          "lo": -0.0238,
+          "hi": 0.019,
           "n_boot": 2000,
           "n_blocks": 7
         }
@@ -85,67 +85,67 @@
       ],
       "per_asset": {
         "SP500": {
-          "n": 112,
-          "n_report_dates": 108,
+          "n": 115,
+          "n_report_dates": 111,
           "n_blocks": 6,
           "first_date": "2026-05-29",
-          "last_date": "2026-11-27",
-          "n_interval_claims": 37,
+          "last_date": "2026-12-04",
+          "n_interval_claims": 40,
           "interval_record_starts": "2026-09-07",
-          "coverage_iqr": 0.4595,
+          "coverage_iqr": 0.425,
           "coverage_ci": {
-            "lo": 0.25,
+            "lo": 0.2105,
             "hi": 0.619,
             "n_boot": 2000,
             "n_blocks": 2
           },
-          "above_median": 0.3839,
+          "above_median": 0.3739,
           "above_median_ci": {
-            "lo": 0.3241,
-            "hi": 0.4468,
+            "lo": 0.3153,
+            "hi": 0.4286,
             "n_boot": 2000,
             "n_blocks": 6
           },
           "pit_histogram": {
-            "0": 0.3514,
-            "1": 0.2703,
-            "2": 0.1892,
-            "3": 0.1892
+            "0": 0.4,
+            "1": 0.25,
+            "2": 0.175,
+            "3": 0.175
           },
           "unit": "%",
           "mean_pinball": {
-            "published": 0.756,
-            "unconditional": 0.76,
-            "trailing_250": 0.7628,
-            "har_gaussian": 0.718
+            "published": 0.7766,
+            "unconditional": 0.7832,
+            "trailing_250": 0.7824,
+            "har_gaussian": 0.7359
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": 0.0052,
-              "n": 112,
+              "skill": 0.0085,
+              "n": 115,
               "ci": {
-                "lo": -0.0041,
-                "hi": 0.0142,
+                "lo": 0.0007,
+                "hi": 0.0188,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "trailing_250": {
-              "skill": -0.0038,
-              "n": 112,
+              "skill": 0.001,
+              "n": 115,
               "ci": {
-                "lo": -0.0235,
-                "hi": 0.0159,
+                "lo": -0.0143,
+                "hi": 0.0197,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "har_gaussian": {
-              "skill": 0.0478,
-              "n": 104,
+              "skill": 0.0556,
+              "n": 107,
               "ci": {
                 "lo": 0.012,
-                "hi": 0.093,
+                "hi": 0.1011,
                 "n_boot": 2000,
                 "n_blocks": 5
               }
@@ -153,67 +153,67 @@
           }
         },
         "Gold": {
-          "n": 112,
-          "n_report_dates": 108,
+          "n": 115,
+          "n_report_dates": 111,
           "n_blocks": 6,
           "first_date": "2026-05-29",
-          "last_date": "2026-11-27",
-          "n_interval_claims": 37,
+          "last_date": "2026-12-04",
+          "n_interval_claims": 40,
           "interval_record_starts": "2026-09-07",
-          "coverage_iqr": 0.2973,
+          "coverage_iqr": 0.325,
           "coverage_ci": {
-            "lo": 0.125,
+            "lo": 0.2105,
             "hi": 0.4286,
             "n_boot": 2000,
             "n_blocks": 2
           },
-          "above_median": 0.3482,
+          "above_median": 0.3478,
           "above_median_ci": {
-            "lo": 0.1769,
-            "hi": 0.5804,
+            "lo": 0.1791,
+            "hi": 0.5606,
             "n_boot": 2000,
             "n_blocks": 6
           },
           "pit_histogram": {
-            "0": 0.5676,
-            "1": 0.2162,
-            "2": 0.0811,
-            "3": 0.1351
+            "0": 0.525,
+            "1": 0.25,
+            "2": 0.075,
+            "3": 0.15
           },
           "unit": "%",
           "mean_pinball": {
-            "published": 1.5525,
-            "unconditional": 1.4932,
-            "trailing_250": 1.5325,
-            "har_gaussian": 1.4531
+            "published": 1.5306,
+            "unconditional": 1.4728,
+            "trailing_250": 1.5136,
+            "har_gaussian": 1.4358
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": -0.0397,
-              "n": 112,
+              "skill": -0.0393,
+              "n": 115,
               "ci": {
                 "lo": -0.1229,
-                "hi": 0.0531,
+                "hi": 0.0522,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "trailing_250": {
-              "skill": -0.0263,
-              "n": 112,
+              "skill": -0.0277,
+              "n": 115,
               "ci": {
                 "lo": -0.1283,
-                "hi": 0.0742,
+                "hi": 0.0681,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "har_gaussian": {
-              "skill": 0.0268,
-              "n": 112,
+              "skill": 0.0251,
+              "n": 115,
               "ci": {
-                "lo": -0.0122,
-                "hi": 0.0653,
+                "lo": -0.0132,
+                "hi": 0.061,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
@@ -221,67 +221,67 @@
           }
         },
         "WTI Oil": {
-          "n": 112,
-          "n_report_dates": 108,
+          "n": 115,
+          "n_report_dates": 111,
           "n_blocks": 6,
           "first_date": "2026-05-29",
-          "last_date": "2026-11-27",
-          "n_interval_claims": 37,
+          "last_date": "2026-12-04",
+          "n_interval_claims": 40,
           "interval_record_starts": "2026-09-07",
-          "coverage_iqr": 0.5405,
+          "coverage_iqr": 0.5,
           "coverage_ci": {
-            "lo": 0.5238,
-            "hi": 0.5625,
+            "lo": 0.4737,
+            "hi": 0.5238,
             "n_boot": 2000,
             "n_blocks": 2
           },
-          "above_median": 0.4821,
+          "above_median": 0.4696,
           "above_median_ci": {
-            "lo": 0.2583,
-            "hi": 0.6574,
+            "lo": 0.2439,
+            "hi": 0.6396,
             "n_boot": 2000,
             "n_blocks": 6
           },
           "pit_histogram": {
-            "0": 0.2703,
-            "1": 0.2703,
-            "2": 0.2703,
-            "3": 0.1892
+            "0": 0.325,
+            "1": 0.25,
+            "2": 0.25,
+            "3": 0.175
           },
           "unit": "%",
           "mean_pinball": {
-            "published": 3.03,
-            "unconditional": 3.0131,
-            "trailing_250": 3.0726,
-            "har_gaussian": 3.0206
+            "published": 3.0103,
+            "unconditional": 2.993,
+            "trailing_250": 3.0527,
+            "har_gaussian": 2.9951
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": -0.0056,
-              "n": 112,
+              "skill": -0.0058,
+              "n": 115,
               "ci": {
-                "lo": -0.0409,
-                "hi": 0.0392,
+                "lo": -0.0401,
+                "hi": 0.0377,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "trailing_250": {
-              "skill": -0.0197,
-              "n": 112,
+              "skill": -0.0199,
+              "n": 115,
               "ci": {
-                "lo": -0.0477,
-                "hi": 0.0064,
+                "lo": -0.0465,
+                "hi": 0.006,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
             },
             "har_gaussian": {
-              "skill": -0.0025,
-              "n": 112,
+              "skill": -0.0007,
+              "n": 115,
               "ci": {
-                "lo": -0.024,
-                "hi": 0.0185,
+                "lo": -0.0158,
+                "hi": 0.0198,
                 "n_boot": 2000,
                 "n_blocks": 6
               }
@@ -289,56 +289,56 @@
           }
         },
         "UST10Y": {
-          "n": 32,
-          "n_report_dates": 32,
+          "n": 35,
+          "n_report_dates": 35,
           "n_blocks": 2,
           "first_date": "2026-09-16",
-          "last_date": "2026-11-27",
-          "n_interval_claims": 32,
+          "last_date": "2026-12-04",
+          "n_interval_claims": 35,
           "interval_record_starts": "2026-09-16",
-          "coverage_iqr": 0.2188,
+          "coverage_iqr": 0.2,
           "coverage_ci": {
-            "lo": 0.1818,
+            "lo": 0.1429,
             "hi": 0.2381,
             "n_boot": 2000,
             "n_blocks": 2
           },
-          "above_median": 0.4375,
+          "above_median": 0.4,
           "above_median_ci": {
             "lo": 0.3333,
-            "hi": 0.6364,
+            "hi": 0.5,
             "n_boot": 2000,
             "n_blocks": 2
           },
           "pit_histogram": {
-            "0": 0.4062,
-            "1": 0.1562,
-            "2": 0.0625,
-            "3": 0.375
+            "0": 0.4571,
+            "1": 0.1429,
+            "2": 0.0571,
+            "3": 0.3429
           },
           "unit": "bp",
           "mean_pinball": {
-            "published": 5.521,
-            "unconditional": 5.4394,
-            "trailing_250": 5.716
+            "published": 5.597,
+            "unconditional": 5.5039,
+            "trailing_250": 5.8257
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": -0.015,
-              "n": 32,
+              "skill": -0.0169,
+              "n": 35,
               "ci": {
                 "lo": -0.023,
-                "hi": -0.0061,
+                "hi": -0.0114,
                 "n_boot": 2000,
                 "n_blocks": 2
               }
             },
             "trailing_250": {
-              "skill": -0.0509,
-              "n": 32,
+              "skill": -0.0585,
+              "n": 35,
               "ci": {
                 "lo": -0.0908,
-                "hi": -0.0065,
+                "hi": -0.0292,
                 "n_boot": 2000,
                 "n_blocks": 2
               }
@@ -346,56 +346,56 @@
           }
         },
         "DXY": {
-          "n": 32,
-          "n_report_dates": 32,
+          "n": 35,
+          "n_report_dates": 35,
           "n_blocks": 2,
           "first_date": "2026-09-16",
-          "last_date": "2026-11-27",
-          "n_interval_claims": 32,
+          "last_date": "2026-12-04",
+          "n_interval_claims": 35,
           "interval_record_starts": "2026-09-16",
-          "coverage_iqr": 0.4688,
+          "coverage_iqr": 0.4857,
           "coverage_ci": {
-            "lo": 0.2727,
+            "lo": 0.3571,
             "hi": 0.5714,
             "n_boot": 2000,
             "n_blocks": 2
           },
-          "above_median": 0.6875,
+          "above_median": 0.6857,
           "above_median_ci": {
             "lo": 0.5714,
-            "hi": 0.9091,
+            "hi": 0.8571,
             "n_boot": 2000,
             "n_blocks": 2
           },
           "pit_histogram": {
-            "0": 0.0938,
-            "1": 0.2188,
-            "2": 0.25,
-            "3": 0.4375
+            "0": 0.0857,
+            "1": 0.2286,
+            "2": 0.2571,
+            "3": 0.4286
           },
           "unit": "%",
           "mean_pinball": {
-            "published": 0.2547,
-            "unconditional": 0.2606,
-            "trailing_250": 0.2559
+            "published": 0.2466,
+            "unconditional": 0.2531,
+            "trailing_250": 0.247
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": 0.0227,
-              "n": 32,
+              "skill": 0.0257,
+              "n": 35,
               "ci": {
                 "lo": 0.0158,
-                "hi": 0.03,
+                "hi": 0.0351,
                 "n_boot": 2000,
                 "n_blocks": 2
               }
             },
             "trailing_250": {
-              "skill": 0.0182,
-              "n": 32,
+              "skill": 0.0242,
+              "n": 35,
               "ci": {
-                "lo": 0.0174,
-                "hi": 0.0189,
+                "lo": 0.0189,
+                "hi": 0.0292,
                 "n_boot": 2000,
                 "n_blocks": 2
               }
@@ -403,54 +403,54 @@
           }
         },
         "Bitcoin": {
-          "n": 57,
-          "n_report_dates": 57,
+          "n": 61,
+          "n_report_dates": 61,
           "n_blocks": 3,
           "first_date": "2026-09-14",
-          "last_date": "2026-12-01",
-          "n_interval_claims": 57,
+          "last_date": "2026-12-07",
+          "n_interval_claims": 61,
           "interval_record_starts": "2026-09-14",
-          "coverage_iqr": 0.6842,
+          "coverage_iqr": 0.6557,
           "coverage_ci": {
-            "lo": 0.5333,
+            "lo": 0.4737,
             "hi": 0.7619,
             "n_boot": 2000,
             "n_blocks": 3
           },
-          "above_median": 0.2982,
+          "above_median": 0.3115,
           "above_median_ci": {
-            "lo": 0.1333,
+            "lo": 0.2105,
             "hi": 0.4762,
             "n_boot": 2000,
             "n_blocks": 3
           },
           "pit_histogram": {
-            "0": 0.2105,
-            "1": 0.4912,
-            "2": 0.193,
-            "3": 0.1053
+            "0": 0.2295,
+            "1": 0.459,
+            "2": 0.1967,
+            "3": 0.1148
           },
           "unit": "%",
           "mean_pinball": {
-            "published": 2.031,
-            "unconditional": 2.1238,
-            "trailing_250": 2.01,
-            "har_gaussian": 2.0324
+            "published": 2.2101,
+            "unconditional": 2.3057,
+            "trailing_250": 2.2004,
+            "har_gaussian": 2.2177
           },
           "skill_vs_unconditional": {
             "published": {
-              "skill": 0.0437,
-              "n": 57,
+              "skill": 0.0415,
+              "n": 61,
               "ci": {
                 "lo": -0.065,
-                "hi": 0.0839,
+                "hi": 0.0803,
                 "n_boot": 2000,
                 "n_blocks": 3
               }
             },
             "trailing_250": {
-              "skill": 0.0536,
-              "n": 57,
+              "skill": 0.0457,
+              "n": 61,
               "ci": {
                 "lo": 0.0145,
                 "hi": 0.0702,
@@ -459,8 +459,8 @@
               }
             },
             "har_gaussian": {
-              "skill": 0.0431,
-              "n": 57,
+              "skill": 0.0382,
+              "n": 61,
               "ci": {
                 "lo": -0.0217,
                 "hi": 0.0789,
@@ -721,35 +721,35 @@
   },
   "sealed": {
     "t5": {
-      "n": 232,
-      "n_report_dates": 62,
-      "n_blocks": 3,
+      "n": 251,
+      "n_report_dates": 66,
+      "n_blocks": 4,
       "first_date": "2026-09-07",
-      "last_date": "2026-12-01",
-      "n_interval_claims": 232,
+      "last_date": "2026-12-07",
+      "n_interval_claims": 251,
       "interval_record_starts": "2026-09-07",
-      "coverage_iqr": 0.4698,
+      "coverage_iqr": 0.4542,
       "coverage_ci": {
-        "lo": 0.3067,
-        "hi": 0.5802,
+        "lo": 0.2979,
+        "hi": 0.5643,
         "n_boot": 2000,
-        "n_blocks": 3
+        "n_blocks": 4
       },
-      "above_median": 0.3966,
+      "above_median": 0.3865,
       "above_median_ci": {
-        "lo": 0.321,
-        "hi": 0.4737,
+        "lo": 0.3191,
+        "hi": 0.4498,
         "n_boot": 2000,
-        "n_blocks": 3
+        "n_blocks": 4
       },
       "pit_histogram": {
-        "0": 0.3103,
-        "1": 0.2931,
-        "2": 0.1767,
-        "3": 0.2198
+        "0": 0.3307,
+        "1": 0.2829,
+        "2": 0.1713,
+        "3": 0.2151
       },
       "pooled_skill": {
-        "skill": -0.0129,
+        "skill": -0.01,
         "arm": "published",
         "benchmark": "unconditional",
         "weighting": "equal per asset",
@@ -762,13 +762,13 @@
         "min_pool_blocks": 2,
         "ci": {
           "lo": -0.041,
-          "hi": 0.004,
+          "hi": 0.0066,
           "n_boot": 2000,
           "n_blocks": 2
         }
       },
       "pooled_skill_all_assets": {
-        "skill": 0.0021,
+        "skill": 0.0034,
         "arm": "published",
         "benchmark": "unconditional",
         "weighting": "equal per asset",
@@ -783,10 +783,10 @@
         "excluded": {},
         "min_pool_blocks": 2,
         "ci": {
-          "lo": -0.0406,
-          "hi": 0.0219,
+          "lo": -0.0325,
+          "hi": 0.0201,
           "n_boot": 2000,
-          "n_blocks": 3
+          "n_blocks": 4
         }
       },
       "pooled_universe": [
@@ -796,8 +796,8 @@
       ],
       "verdict": {
         "verdict": "underpowered",
-        "reason": "3 independent blocks < 8 required",
-        "n_blocks": 3
+        "reason": "4 independent blocks < 8 required",
+        "n_blocks": 4
       }
     },
     "t20": {
