@@ -1,5 +1,5 @@
 source:  cron-primary
-asof:    2026-12-16
-landed:  2026-12-16T06:23:29Z
+asof:    2026-12-17
+landed:  2026-12-17T06:23:20Z
 trigger: workflow_dispatch
-run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/49734381688
+run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/49991495576
