@@ -1,5 +1,5 @@
 source:  cron-catchup
-asof:    2026-12-23
-landed:  2026-12-23T10:47:52Z
+asof:    2026-12-24
+landed:  2026-12-24T10:47:36Z
 trigger: workflow_dispatch
-run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/51313146445
+run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/51568789728
