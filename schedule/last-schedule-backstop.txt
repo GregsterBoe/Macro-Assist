@@ -1,5 +1,5 @@
 source:  schedule-backstop
-asof:    2026-12-24
-landed:  2026-12-24T20:11:55Z
+asof:    2026-12-25
+landed:  2026-12-25T20:03:03Z
 trigger: schedule
-run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/51659206877
+run:     https://github.com/GregsterBoe/Macro-Assist/actions/runs/51840532107
